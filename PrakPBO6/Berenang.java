@@ -1,0 +1,3 @@
+interface Berenang {
+    void berenang();
+}

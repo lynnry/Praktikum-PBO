@@ -1,0 +1,3 @@
+interface Terbang {
+    void terbang();
+}
